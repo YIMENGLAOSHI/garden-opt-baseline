@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 29 次提交 · **千界花园 K1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-opt-baseline/commits/main) · **千界花园 K1 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 任何「我们的优化方法找到了更好的 X」主张必须附**同评估预算**的随机搜索/随机策略对照；预算口径预注册写定，收益报告为相对随机基线的增量。
 
@@ -46,7 +46,7 @@ python3 tools/random_search.py --space '{"x":[0,1],"y":[0,1]}' --budget 50 --see
 
 | 项目 | 关系 |
 |---|---|
-| [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | 差距量化下游 |
-| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | RL 主张对象 |
+| [garden-sim2real](https://github.com/YIMENGLAOSHI/garden-sim2real) | 差距量化下游 |
+| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | RL 主张对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
